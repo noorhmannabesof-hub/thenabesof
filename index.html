@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nabesof</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0a0a0f;
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#00bfff33,transparent 70%);
+    top:-200px;
+    left:-200px;
+    z-index:-1;
+}
+
+header{
+    padding:80px 20px 50px;
+}
+
+header h1{
+    font-size:50px;
+    color:#00bfff;
+    letter-spacing:3px;
+}
+
+header p{
+    margin-top:15px;
+    color:#bbb;
+    font-size:18px;
+}
+
+.section{
+    padding:40px 20px 80px;
+}
+
+.channels{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:#14141c;
+    padding:35px 25px;
+    width:280px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,191,255,0.15);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(0,191,255,0.5);
+}
+
+.card h3{
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:14px;
+    color:#aaa;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    border-radius:30px;
+    background:linear-gradient(45deg,#00bfff,#0066ff);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #00bfff;
+}
+
+footer{
+    padding:25px;
+    background:#0f0f15;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE NABESOF</h1>
+    <p>Connecting Tech • Community • Multiverse</p>
+</header>
+
+<section class="section">
+    <h2>Join Our Channels</h2>
+
+    <div class="channels">
+
+        <div class="card">
+            <h3>The Nabesof</h3>
+            <p>Main WhatsApp Community Channel</p>
+            <a class="btn" href="https://whatsapp.com/channel/0029VbBk9NABPzjeTd1Pu433" target="_blank">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>The Nabesof Tech</h3>
+            <p>Tech Updates on WhatsApp</p>
+            <a class="btn" href="https://whatsapp.com/channel/0029VbB16eF6mYPDeNo5pQ1F" target="_blank">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>The Nabesof Tech</h3>
+            <p>Tech Channel on Telegram</p>
+            <a class="btn" href="https://t.me/thenabesoftech" target="_blank">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>The Nabesof Multiverse</h3>
+            <p>Exclusive Telegram Multiverse Community</p>
+            <a class="btn" href="https://t.me/+6hEHMtoFXUEyMDNk" target="_blank">Enter Now</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 The Nabesof | All Rights Reserved
+</footer>
+
+</body>
+</html>
